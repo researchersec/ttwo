@@ -1,9 +1,9 @@
 {
-    "open": NaN,
-    "high": NaN,
-    "low": NaN,
-    "close": NaN,
-    "volume": 3889338.0,
-    "weekly_change": NaN,
-    "monthly_change": NaN
+    "open": 205.33999633789062,
+    "high": 205.77000427246094,
+    "low": 197.5399932861328,
+    "close": 201.5800018310547,
+    "volume": 4008200.0,
+    "weekly_change": -10.726306861542168,
+    "monthly_change": -1.1523517526245897
 }
